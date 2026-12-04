@@ -1,3 +1,5 @@
+"""Write the make.fun group-chat entry to the required output file."""
+
 from pathlib import Path
 
 ENTRY = "My Therapist Has a Rubric"
